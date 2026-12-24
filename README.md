@@ -59,7 +59,53 @@ A live colour palette explorer for New Zealand territorial authority maps.
 **Christchurch street slope map** (in progress)
 A fully client-side web map that reads LINZ Terrain-RGB tiles and calculates slope with Horn's method, no server round trips required.
 
-![Selected projects](banner1.png)
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/The-Perfect-Square"><img src="https://raw.githubusercontent.com/mvanenter/The-Perfect-Square/main/images/The_Perfect_Square.png" alt="Twenty parcels marked across Aotearoa" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/The-Perfect-Square">The Perfect Square</a></strong><br>
+      I tested 2,471,398 New Zealand land parcels. Just 20 met my criteria for a square in the cadastral data.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/Sashiko"><img src="https://raw.githubusercontent.com/mvanenter/Sashiko/main/artwork/Sashiko.jpg" alt="Indigo channels and stitched gravel bars on the Rakaia" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/Sashiko">Sashiko</a></strong><br>
+      I traced the braided Rakaia River from aerial imagery and followed the shape of each gravel bar with rows of stitches.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/Jade"><img src="https://raw.githubusercontent.com/mvanenter/Jade/main/assets/Jade_Web.jpg" alt="Green relief and gold slopes in Mù Cang Chải" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/Jade">Jade</a></strong><br>
+      A river winds between cultivated slopes in northern Vietnam. I used Python and ArcGIS Pro to map the valley at 1:20,000.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/Constellation"><img src="https://raw.githubusercontent.com/mvanenter/Constellation/main/artwork/Constellation_Web.png" alt="Lights along the Nile Valley and Delta" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/Constellation">Constellation</a></strong><br>
+      I turned a year of VIIRS night lights into a star chart of the Nile Valley and Delta.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/TheInvisibleOcean"><img src="https://raw.githubusercontent.com/mvanenter/TheInvisibleOcean/main/assets/world.png" alt="World map of apparent fishing effort in 2024" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/TheInvisibleOcean">The Invisible Ocean</a></strong><br>
+      Where does industrial fishing concentrate? Explore monthly patterns in 2024 vessel tracking data.<br><a href="https://github.com/mvanenter/TheInvisibleOcean/blob/main/assets/Public_A2.pdf">View the A2 map</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mvanenter/Ghosts-of-the-Danube"><img src="https://raw.githubusercontent.com/mvanenter/Ghosts-of-the-Danube/main/assets/II.jpg" alt="Former river channels on the Austrian floodplain" width="100%"></a>
+      <br><strong><a href="https://github.com/mvanenter/Ghosts-of-the-Danube">Ghosts of the Danube</a></strong><br>
+      A 1 m relative elevation model reveals old river channels between Vienna and Hainburg.
+    </td>
+  </tr>
+</table>
+
+**More cartography** · [Amsterdam in lace](https://github.com/mvanenter/Lace) · [Cyclades bathymetry](https://github.com/mvanenter/Mamma-Mia) · [Namibian dunes](https://github.com/mvanenter/Dune) · [Barcelona’s street grid](https://github.com/mvanenter/Tetris) · [Icelandic faults](https://github.com/mvanenter/Kintsugi)
+
+**Spatial analysis** · [The Arteries of Phoenix](https://github.com/mvanenter/The-Arteries-of-Phoenix) · [Cyber Atlas](https://github.com/mvanenter/Cyber-Atlas)
+
+<details>
+<summary>Earlier maps and apps</summary>
 
 <table>
   <tr>
@@ -110,16 +156,18 @@ A fully client-side web map that reads LINZ Terrain-RGB tiles and calculates slo
       </p>
     </td>
   </tr>
-<td width="50%">
+  <tr>
+<td colspan="2">
   <p align="center">
-    <a href="https://github.com">
-      <img src="MeteoriteFind.png" alt="Meteorite Finds Global Distribution Map" width="100%">
-    </a>
+    <img src="MeteoriteFind.png" alt="Meteorite Finds Global Distribution Map" width="50%">
     <br><b>Meteorite Finds</b><br>
     ArcGIS Pro + Python Hexagonal Binning
   </p>
 </td>
+  </tr>
 </table>
+
+</details>
 
 ## Right now
 
