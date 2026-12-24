@@ -76,7 +76,7 @@
     <!-- Location Tag (Stagger-In) -->
     <g transform="translate(20, 220)" class="stagger-in stagger-3">
         <rect width="160" height="34" rx="17" fill="#1e293b" stroke="#334155" stroke-width="1"/>
-        <text x="80" y="22" font-family="system-ui, -apple-system" font-size="14" font-weight="500" fill="#94a3b8" text-anchor="middle">Canterbury, NZ</text>
+        <text x="80" y="22" font-family="system-ui, -apple-system" font-size="14" font-weight="500" fill="#94a3b8" text-anchor="middle">New Zealand</text>
     </g>
   </g>
 

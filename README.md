@@ -5,21 +5,9 @@
   <img src="./gemini.svg" alt="Melanie van Enter, GIS and geospatial specialist" width="100%">
 </p>
 
-GIS and geospatial specialist based in Canterbury, New Zealand. I turn open spatial data into pipelines, web maps, and tools people can actually use.
+I’m a GIS and geospatial specialist based in New Zealand. I specialise in spatial analysis, cartography, Python automation and interactive web mapping.
 
-My work sits where geospatial analysis meets software. I automate data cleaning with Python, wrangle messy GIS data into clean schemas, and put the results on the web. I care about data that are accurate, readable, and useful.
-
-## About Me
-
-☕ `Powered by coffee, ideally a mocha.`
-
-🐾 `Boxer mum to Juniper, my velcro shadow`
-
-📚 `Always halfway through a good nonfiction book`
-
-🥾 `Happiest outdoors with a map and no fixed plan`
-
-✈️ `Slowly planning a big trip through Europe one day`
+I use open data to explore environmental patterns, from the channels of braided rivers to the global footprint of industrial fishing. I share my methods so others can reproduce the analysis.
 
 ## Tech I work with
 
